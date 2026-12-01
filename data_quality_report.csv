@@ -1,0 +1,8 @@
+,Before,After
+Rows,1212,1158
+Missing Year,24,0
+Missing Publisher,18,0
+Missing sales cells,6,0
+Exact duplicates,12,0
+Invalid year,6,0
+Negative sales rows,6,0
